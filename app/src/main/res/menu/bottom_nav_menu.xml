@@ -1,0 +1,24 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:icon="@drawable/home"
+         />
+
+    <item
+        android:id="@+id/navigation_category"
+        android:icon="@drawable/category"
+         />
+
+    <item
+
+        />
+
+    <item
+        android:icon="@drawable/notification"
+         />
+
+    <item
+        android:icon="@drawable/profile"
+         />
+
+</menu>

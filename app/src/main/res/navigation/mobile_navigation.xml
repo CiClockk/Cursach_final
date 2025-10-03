@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_category">
+
+    <fragment
+        android:id="@+id/navigation_card_detail"
+        android:name="com.example.cursach_final.ui.CardDetailFragment"
+        android:label="Card Detail"
+        tools:layout="@layout/fragment_card_detail">
+        <action
+            android:id="@+id/action_cardDetail_to_notification"
+            app:destination="@+id/navigation_notifications" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.cursach_final.ui.home.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_category"
+        android:name="com.example.cursach_final.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_cardDetail"
+            app:destination="@+id/navigation_card_detail" />
+        <action
+            android:id="@+id/action_dashboard_to_notification"
+            app:destination="@+id/notificationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.cursach_final.ui.notifications.NotificationFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_notifications">
+        <action
+            android:id="@+id/action_notification_to_dashboard"
+            app:destination="@+id/navigation_category"
+            app:popUpTo="@+id/navigation_category"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.cursach_final.ui.notifications.NotificationFragment"
+        tools:layout="@layout/fragment_notifications" />
+</navigation>
